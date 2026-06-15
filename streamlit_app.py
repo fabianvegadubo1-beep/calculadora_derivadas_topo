@@ -1,7 +1,7 @@
 import streamlit as st
 import pandas as pd
 
-# Configuración de la pestaña
+# Configuracion de la pestana
 st.set_page_config(page_title="Ajuste Topográfico", page_icon="📐")
 
 # Encabezado
@@ -21,7 +21,7 @@ for i in range(n):
         valor = st.number_input(f"Medición {i+1}", value=125.000, format="%.3f", key=f"med_{i}")
         mediciones.append(valor)
 
-# Botón de cálculo
+# Boton de calculo
 if st.button("Calcular Ajuste por Mínimos Cuadrados", type="primary"):
     suma_L = sum(mediciones)
     valor_ajustado = suma_L / n
@@ -31,7 +31,7 @@ if st.button("Calcular Ajuste por Mínimos Cuadrados", type="primary"):
     st.success(f"**Distancia Más Probable (Ajustada):** {valor_ajustado:.3f} metros")
     st.markdown(f"**Primera Derivada Formada:** $f'(x) = {2*n}x - {2*suma_L:.3f}$")
     
-    # Cálculo de residuos y tabla
+    # Calculo de residuos y tabla
     st.markdown("### Tabla de Residuos ($v_i$)")
     residuos_data = []
     suma_v2 = 0
