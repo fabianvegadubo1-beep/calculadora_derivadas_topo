@@ -27,7 +27,7 @@ if st.button("Calcular Ajuste por Mínimos Cuadrados", type="primary"):
     valor_ajustado = suma_L / n
 
     st.divider()
-    st.subheader("🎯 Resultados del Análisis Matemático")
+    st.subheader("Resultados del Análisis Matemático")
     st.success(f"**Distancia Más Probable (Ajustada):** {valor_ajustado:.3f} metros")
     st.markdown(f"**Primera Derivada Formada:** $f'(x) = {2*n}x - {2*suma_L:.3f}$")
     
