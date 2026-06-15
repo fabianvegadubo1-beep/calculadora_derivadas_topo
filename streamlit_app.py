@@ -2,7 +2,7 @@ import streamlit as st
 import pandas as pd
 
 # Configuracion de la pestana
-st.set_page_config(page_title="Ajuste Topográfico", page_icon="📐")
+st.set_page_config(page_title="Ajuste Topográfico")
 
 # Encabezado
 st.title("Calculadora de Ajuste Topográfico")
