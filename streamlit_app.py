@@ -5,7 +5,7 @@ import pandas as pd
 st.set_page_config(page_title="Ajuste Topográfico", page_icon="📐")
 
 # Encabezado
-st.title("📐 Calculadora de Ajuste Topográfico")
+st.title("Calculadora de Ajuste Topográfico")
 st.markdown("Basado en la minimización del error cuadrático usando cálculo diferencial: $f'(x) = 0$")
 st.divider()
 
